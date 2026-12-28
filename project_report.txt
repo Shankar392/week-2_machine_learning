@@ -1,0 +1,34 @@
+
+WEEK 2 - DAY 5
+CUSTOMER CHURN PREDICTION
+
+1. Problem
+Predict customers who may leave the company.
+
+2. Data
+Used a synthetic dataset with 10 features
+for practice and model development.
+
+3. Method
+Compared Logistic Regression, Random Forest
+and XGBoost.
+Used RandomizedSearchCV for model tuning.
+
+4. Results
+Best Model: Tuned XGBoost
+ROC-AUC: 0.948
+F1 Score: 0.84
+
+5. Recommendations
+Identify high-risk customers.
+Improve customer retention.
+Provide targeted customer support.
+
+6. Limitations
+Results are based on sample data.
+Real customer data is needed for
+actual business predictions.
+
+7. Conclusion
+The model was trained, evaluated,
+saved and used to generate predictions.
